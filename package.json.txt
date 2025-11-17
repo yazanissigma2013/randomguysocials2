@@ -1,0 +1,11 @@
+{
+  "name": "randomguy-socials",
+  "version": "1.0.0",
+  "description": "My social media links",
+  "scripts": {
+    "start": "serve -s"
+  },
+  "dependencies": {
+    "serve": "^14.0.0"
+  }
+}
